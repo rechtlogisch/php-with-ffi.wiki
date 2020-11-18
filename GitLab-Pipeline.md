@@ -16,7 +16,7 @@ test:
     paths:
       - vendor/
   script:
-    - composer update --prefer-dist --no-ansi --no-interaction --no-progress --no-scripts
+    - composer install --prefer-dist --no-ansi --no-interaction --no-progress --no-scripts
     - composer test
 
 deploy:
