@@ -4,7 +4,7 @@ Add `bitbucket-pipelines.yml` to your repository.
 
 Example:
 ```yml
-image: rechtlogisch/deployer
+image: rechtlogisch/ffier
 
 pipelines:
   default:
@@ -21,6 +21,8 @@ pipelines:
         script:
           - dep deploy production
 ```
+
+Bitbucket triggers Pipeline jobs on every push to the repository. You can adjust this behavior adding `trigger: manual` or by replacing the `default` with a `custom` pipeline in `bitbucket-pipelines.yml` file (cf.[Bitbucket Documentation](https://support.atlassian.com/bitbucket-cloud/docs/pipeline-triggers/))
 
 For deployment add `deploy.php` and `hosts.yml` to your repository (cf. [Deployer documentation](https://deployer.org/docs/getting-started.html))
 
