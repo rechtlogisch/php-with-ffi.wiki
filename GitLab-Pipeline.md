@@ -4,7 +4,7 @@ Add `.gitlab-ci.yml` to your repository.
 
 Example:
 ```yml
-image: rechtlogisch/ffier
+image: rechtlogisch/php-with-ffi
 
 stages:
   - test
