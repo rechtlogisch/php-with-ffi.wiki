@@ -1,4 +1,4 @@
-Wiki pages for the custom docker image [rechtlogisch/ffier](https://github.com/rechtlogisch/ffier)
+Wiki pages for the custom docker image [rechtlogisch/php-with-ffi](https://github.com/rechtlogisch/php-with-ffi)
 
 # Usage examples
 
