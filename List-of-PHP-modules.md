@@ -1,4 +1,4 @@
-The following PHP modules are included in the custom docker image [FFIer](../../ffier):
+The following PHP modules are included in the custom docker image [php-with-ffi](../../php-with-ffi):
 
 * Core
 * ctype
