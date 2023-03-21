@@ -4,7 +4,7 @@ Add `bitbucket-pipelines.yml` to your repository.
 
 Example:
 ```yml
-image: rechtlogisch/php-with-ffi
+image: ghcr.io/rechtlogisch/php-with-ffi
 
 pipelines:
   default:
