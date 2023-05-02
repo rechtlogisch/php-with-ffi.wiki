@@ -5,7 +5,7 @@ The following PHP modules are included in the custom docker image [php-with-ffi]
 * curl
 * date
 * dom
-* **FFI** *
+* **FFI** (Custom added module)
 * fileinfo
 * filter
 * ftp
@@ -21,7 +21,7 @@ The following PHP modules are included in the custom docker image [php-with-ffi]
 * pdo_sqlite
 * Phar
 * posix
-* random
+* **random** (PHP 8.2 only)
 * readline
 * Reflection
 * session
@@ -35,5 +35,3 @@ The following PHP modules are included in the custom docker image [php-with-ffi]
 * xmlreader
 * xmlwriter
 * zlib
-
-(* Custom added modules)
